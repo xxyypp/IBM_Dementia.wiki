@@ -7,6 +7,7 @@ One of the main reasons for the companion smartphone app is in order to prevent 
 Additionally, the wristband only has a touchscreen and physical buttons for interaction, therefore the configuration of settings such as contact details and navigation type would have been more challenging to implement in a fashion that is simple to use. However, these settings are much easier to change through a smartphone app with a more intuitive and larger interface.
 
 [Source code of the app is available here](https://github.com/xxyypp/IBM_Dementia/tree/master/MyApp/app/src/main)
+[Technical JavaDoc Documentation is available here](http://ibmdementia.x10.bz)
 
 ***
 
