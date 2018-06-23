@@ -33,7 +33,7 @@ Since he app is the companion software for the wristband, the app needs to commu
 
 The flowchart of our app is:
 <p align="center">
-  <img width="250" height="442" src="https://raw.githubusercontent.com/xxyypp/IBM_Dementia/master/Documentation/App_flowchart.png">
+  <img src="https://raw.githubusercontent.com/xxyypp/IBM_Dementia/master/Documentation/App_flowchart.png">
 </p>
 
 ***
