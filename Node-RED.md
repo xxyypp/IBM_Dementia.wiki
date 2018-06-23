@@ -44,36 +44,45 @@ Once, all the setup is done, Paige can be used by opening **127.0.0.1:1880/speak
 
 # Final_BOT funcitonalities
 
-1.          Voice Input
+### 1. Voice Input
+
 An HTML voice recording constantly runs in the background on 127.0.0.1:1880/speaking to record any audio coming into the microphone connected to the Raspberry Pi. This webpage cooperates with a JavaScript that handles audio processing. The speaking page shuts off the microphone for 8 seconds after it sends and audio message to the rest of the flows to ensure that Paige doesn’t hear herself talk and refreshes automatically every 30 seconds to ensure that the microphone doesn’t stop recording because of a timeout.
  
-2.               User Interface (UI) and audio output
+### 2. User Interface (UI) and audio output
+
 The Device’s UI constantly on 127.0.0.1:1880/ui. This UI contains the phone connection and microphone status, an obvious HELP button, the current heart rate measured by the device, the date and time and a text box displaying the Assistant output. The audio output also comes from this page and can therefore be played by any device on the network that goes onto the Raspberry Pi’s IP address. Another tab of the UI page contains all the sensor readings and graphs with past values and is shared online for anyone interested in the user’s wellbeing. (note: the UI is designed to fit on the screen while chromium is on full screen)
  
-3.               Physical Button control
+### 3. Physical Button control
+
 The four physical buttons on the Adafruit PiTFT screen connected to the raspberry Pi are configured to operate the device instead of voice inputs. They have the following uses from top to bottom:
  
-Assistant activation, equivalent of saying “Hello Paige”
-Affirm, equivalent of saying “yes”
-Reject, equivalent of saying “no”
-Conversation flow reset, doesn’t have a speech equivalent. Is used to reset/deactivate the Assistant (can be reactivated by saying “Hello Paige” or pressing button 1)
+* Assistant activation, equivalent of saying “Hello Paige”
+* Affirm, equivalent of saying “yes”
+* Reject, equivalent of saying “no”
+* Conversation flow reset, doesn’t have a speech equivalent. Is used to reset/deactivate the Assistant (can be reactivated by saying “Hello Paige” or pressing button 1)
  
-4.               Watson Assistant communication
+### 4. Watson Assistant communication
+
 When audio is received by the device or a button is pressed, the message is sent to the Assistant node for processing. The output will depend on the input and where the Assistant is in the conversation and will be sent to the UI page.
   
-5.               Sensor readings
+### 5. Sensor readings
+
 Every 20 seconds, the Raspberry Pi runs a Python script that reads the data read by the sensors. The measured values of heart rate, temperature and humidity are sent to UI for display. If these values are outside of some set thresholds they will also trigger a response from the Assistant.
  
-6.               Phone connection status
+### 6. Phone connection status
+
 Every 10 seconds, the Raspberry Pi runs the iwtgetid command in the terminal through Node-RED to check if it is connected to the phone. The connection status is then passed onto the UI to appear as “Phone connected” or “Phone disconnected”.
  
-7.               Data logging
+### 7. Data logging
+
 The values measured by the sensors are also saved onto a file called “heartbeats.txt” on the Raspberry Pi’s Desktop. This file is then shared online through a secure Dropbox account Dropbox that can be available to any user that knows the password.
  
-8.               Directions
+### 8. Directions
+
 After the user requires help (through the HELP button, voice input or App), the Raspberry Pi will receive the coordinates of the user’s current location and the selected “safe place”. These values are treated by the Google Direction node that will output directions towards the “safe place”.
  
-9.               MQTT Communication
+### 9. MQTT Communication
+
 All the communication from phone to Raspberry Pi is done through MQTT. An MQTT Broker runs on the Raspberry Pi and since the phone is on the same network, all the data published by the phone can be read by the Raspberry Pi, vice versa.
 
 ***
@@ -82,18 +91,20 @@ All the communication from phone to Raspberry Pi is done through MQTT. An MQTT B
  
 The prototype doesn’t perform all its functionalities without any trouble, the notable limitations are as follows:
  
-* Inaccurate sensor readings
+### * Inaccurate sensor readings
 
 The temperature and humidity sensor measures skin parameters instead of actual body temperature and humidity, which means that the values aren’t accurate and varies a lot with ambient weather conditions. The pulse sensor is more accurate but can have false readings at times, these cause unwanted responses by the Assistant and therefore errors in operation.
  
-* Dialog limitations
+### * Dialog limitations
 
 The user can easily get confused if they don’t follow the flow of the conversation well or if multiple actions occur at the same time. Resetting the conversation flow is an easy way to get the assistant back on track but this can be frustrating for the user. The variety of conversation understood by the assistant is also very limited.
  
-* Microphone problems
+### * Microphone problems
 
 The API used for the speech recognition has a built-in timeout interval that turns off the mic if no voice is detected for a certain period of time. While running it on the Raspberry Pi, this timeout is not constant meaning that it is hard to predict when the mic will turn off. Currently, this is worked around by having the speaking page refresh every 30 seconds (which turn the mic back on), however, this means that if the timeout delay is shorter than 30 seconds, the mic will still turn off and if the refresh occurs during the 8 seconds where the mic is supposed to be turned off, the Assistant might hear itself speak. Also, the “Phone connected” message on the UI only corresponds to the 8 seconds turn off after speech is transmitted to the Assistant, it doesn’t react to the mic turning off because of errors.
  
-* Data Logging
+### * Data Logging
 
 Currently the “heartbeats.txt” file is overwritten every time we measure a new sensor value, this can easily be changed by changing the /home/pi/Desktop/heartbeats node’s “action” setting to “append to file” but this will cause the text file to get a new line every 20 seconds causing 4320 lines/day making it very unclear.
+![heartbeats.txt Node](https://github.com/xxyypp/IBM_Dementia/blob/master/Documentation/heartbeats_node.png)
+![Node settings](https://github.com/xxyypp/IBM_Dementia/blob/master/Documentation/file_node_set.png)
