@@ -1,6 +1,7 @@
-### Introduction
+# Introduction
 The device needs to be able to detect when the user needs help without requiring an active participation. Sensors are therefore needed, and by using the sensor data, Paige tries to determine how the user is feeling. Patient temperature, humidity (related to sweat) and heart rate were determined to be the most basic and easy to use health signals. Paige is therefore equipped with an Adafruit BME280 Temperature and humidity sensor and a Pulse sensor.
 
+***
 
 ## Design choices:
 These sensors are soldered onto a board, fixed under the Raspberry Pi’s that is directly connected to the computer’s GPIO pins. Their positioning allows them to be as close as possible to the patient’s skin.
