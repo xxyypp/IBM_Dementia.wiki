@@ -42,7 +42,7 @@ The Watson Assistant Node also needs to be connected to a Workspace that contain
 
 Once, all the setup is done, Paige can be used by opening **127.0.0.1:1880/speaking** in the background and **127.0.0.1:1880/ui** for the user interface.
 
-###
+***
 
 # Final_BOT funcitonalities
 
