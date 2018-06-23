@@ -80,7 +80,7 @@ The flowchart of our app is:
 
 * Low battery warning message, send the current location to all shortcuts if the battery level is crucial.
 <p align="center">
-  <img width="250" height="442" src="https://raw.githubusercontent.com/xxyypp/IBM_Dementia/master/Documentation/app_screenshot_battery_warning.jpg">
+  <img src="https://raw.githubusercontent.com/xxyypp/IBM_Dementia/master/Documentation/app_screenshot_battery_warning.jpg">
 </p>
 
 ***
