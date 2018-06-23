@@ -44,7 +44,7 @@ Once, all the setup is done, Paige can be used by opening **127.0.0.1:1880/speak
 
 ***
 
-# Final_BOT funcitonalities
+# Final_BOT functionalities
 
 ### 1. Voice Input
 
