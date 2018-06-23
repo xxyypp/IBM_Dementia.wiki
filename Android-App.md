@@ -77,3 +77,28 @@ Since he app is the companion software for the wristband, the app needs to commu
 <p align="center">
   <img width="250" height="442" src="https://raw.githubusercontent.com/xxyypp/IBM_Dementia/master/Documentation/app_screenshot.jpg">
 </p>
+
+***
+
+### Current limitation:
+
+* Known bugs: 
+  * MQTT run as service in the background to periodically send current location data. If it is the first time running the app, it sometimes crashes.
+* Phone currently acts as hotspot to enable wristband functionality and MQTT broker/connection
+* Text messages (SMS) are the only form of communication in the current build
+* MQTT protocol have 
+* MQTT broker IP address is fixed, need to be defined and updated when use different devices
+
+***
+
+### Future development:
+- [ ] Currently for navigation, the Google maps app is opened and navigation is started instantly. Future work would involve incorporating navigation directly on the map shown in the app main page to avoid ever leaving the app main screen.
+
+- [ ] Allow for more forms of configurable communication, such as WhatsApp, Facebook messenger, Skype etc.
+
+- [ ] Allow for custom safe places, such as known houses or workplaces.
+
+- [ ] Allow for real time tracking instead of periodic snapshot current location data through SMS.
+Have the navigation inside the app itself, without opening the external app. 
+
+- [ ] Bluetooth earphone/ speaker connection can be designed and applied. So that the user can hear and use the Paige AI easier, more convenient and more accurate.
