@@ -1,6 +1,6 @@
 # Introduction
 
-Since Paige had to designed using IBM Watson tools, especially Node-RED, the device must be compatible with every one of these programs and API’s. In addition, the Dementia Protector should also be wearable and able to connect to the internet wirelessly to use all the IBM watson functionalities. For the above reasons, a Raspberry Pi was used for the prototyping.
+Since Paige was designed using IBM Watson tools, especially Node-RED, the device must be compatible with every one of these services. In addition, the Dementia Protector should also be wearable and able to connect to the internet wirelessly to use all the IBM watson functionalities. For the above reasons, a Raspberry Pi was used for the prototyping.
  
 The first model tested that meets these requirements is the **Raspberry Pi Zero W**, specifically because of its small size. However, after a few tests, it was clear that this device doesn’t have the necessary computational power to provide smooth prototyping and probably wouldn’t even be able to run our final Node-RED flows. The **Raspberry Pi 3 B+** was therefore our next and final approach. The raspberry Pi is used with an **Adafruit PiTFT** screen to display the UI.
 
