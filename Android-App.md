@@ -31,6 +31,11 @@ A concern was that the user might forget to charge their phone before going out 
 
 Since he app is the companion software for the wristband, the app needs to communicate with the wristband. We are using MQTT as the protocol for transmitting the information between the two devices. MQTT is a lightweight IoT communication protocol that was developed by IBM. (Link for MQTT website). One alternative option for the protocol is Bluetooth Low Energy. Both of these have their respective pros and cons. Since NodeRed includes an API for MQTT functionality, it was decided to use MQTT in the build. 
 
+The flowchart of our app is:
+<p align="center">
+  <img width="250" height="442" src="https://raw.githubusercontent.com/xxyypp/IBM_Dementia/master/Documentation/App_flowchart.png">
+</p>
+
 ***
 
 ### **Current features:**
@@ -83,11 +88,10 @@ Since he app is the companion software for the wristband, the app needs to commu
 ### Current limitation:
 
 * Known bugs: 
-  * MQTT run as service in the background to periodically send current location data. If it is the first time running the app, it sometimes crashes.
-* Phone currently acts as hotspot to enable wristband functionality and MQTT broker/connection
+  * MQTT runs as service in the background to periodically send current location data. If it is the first time running the app, it sometimes crashes.
+* Phone currently acts as the hotspot to enable wristband functionality and MQTT broker/connection
 * Text messages (SMS) are the only form of communication in the current build
-* MQTT protocol have 
-* MQTT broker IP address is fixed, need to be defined and updated when use different devices
+* MQTT broker IP address is fixed, need to be defined and updated when using different devices
 
 ***
 
@@ -98,7 +102,7 @@ Since he app is the companion software for the wristband, the app needs to commu
 
 - [ ] Allow for custom safe places, such as known houses or workplaces.
 
-- [ ] Allow for real time tracking instead of periodic snapshot current location data through SMS.
+- [ ] Allow for real-time tracking instead of periodic snapshot current location data through SMS.
 Have the navigation inside the app itself, without opening the external app. 
 
 - [ ] Bluetooth earphone/ speaker connection can be designed and applied. So that the user can hear and use the Paige AI easier, more convenient and more accurate.
