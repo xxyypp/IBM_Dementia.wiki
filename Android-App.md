@@ -1,0 +1,79 @@
+# **Introduction**
+
+During the initial planning phase of the project, some design decisions were made in order to maximise functionality while minimizing cost. The aim was to create a product that was genuinely useful to a dementia patient, and as accessible to the market as possible.
+
+One of the main reasons for the companion smartphone app is in order to prevent the need for a GPS module in the wristband itself, which would have driven up price drastically. By using existing hardware in a smartphone, this additional cost could be avoided. Another reason for a companion app is that a main function of the overall product is instant communication with carers of the dementia patient (referred to as the user) during a period where the user might require help when out alone in public. A phone to communicate through was the clear choice for providing this feature.
+
+Additionally, the wristband only has a touchscreen and physical buttons for interaction, therefore the configuration of settings such as contact details and navigation type would have been more challenging to implement in a fashion that is simple to use. However, these settings are much easier to change through a smartphone app with a more intuitive and larger interface.
+
+[Source code of the app is available here](https://github.com/xxyypp/IBM_Dementia/tree/master/MyApp/app/src/main)
+
+***
+
+### **Design Consideration:**
+
+The app is a companion software for the wristband. During initial project planning, arguments were made for the use of the wristband itself for obtaining the user’s current location and navigating to the nearest safe place. However, this meant that all the calculation would be held in the wristband. This might cause problems like overheating (processing speed decrease, might be crucial in the emergency case.) and production cost. To solve the problem, we decided to send the SMS message and obtain the GPS location via the phone.
+
+The app relies on the following APIs for some functionalities, such as for location services:
+
+* Google Map SDK
+* Google Directions API
+* Google Places API
+* MQTT Broker
+
+The user interface was designed to be as simple and intuitive as possible, with _large icons_ for the crucial features such as the **HELP** button and contact icons, no unnecessary UI clutter if not required, and a large map to make the current location more visible to the user. Additionally, the main page has no gestures required, such as _swiping_ between tabs, in order to access app functions. The only two icons in the action bar are for the settings page, which the user would not need to access when in public since relevant settings would be setup beforehand, and a “to-do” button to add a task. Furthermore, the app states clearly at the top, in the action bar, if the wristband is connected or not. 
+
+A concern was that the user might forget to charge their phone before going out in public, and the phone might die, cutting off GPS data and communication abilities from the wristband. To combat this, a battery monitoring feature was added to the app. If the phone battery is somewhat low, a notification is sent, along with an optional vibrate alert) to warn the user to charge their phone before heading out. If the phone reaches a **critical battery level**, an automatic help signal is sent to the carers of the user, alerting them that the user is in a dangerous situation and may need to be collected. The usual current location and next safe place location are sent to the carers (see **Help** function).
+
+<p align="center">
+  <img width="250" height="442" src="https://raw.githubusercontent.com/xxyypp/IBM_Dementia/master/Documentation/app_screenshot_main.jpg">
+</p>
+
+Since he app is the companion software for the wristband, the app needs to communicate with the wristband. We are using MQTT as the protocol for transmitting the information between the two devices. MQTT is a lightweight IoT communication protocol that was developed by IBM. (Link for MQTT website). One alternative option for the protocol is Bluetooth Low Energy. Both of these have their respective pros and cons. Since NodeRed includes an API for MQTT functionality, it was decided to use MQTT in the build. 
+
+***
+
+### **Current features:**
+
+* Help button in the app main page, operating the same function as the wristband.
+<p align="center">
+  <img width="250" height="442" src="https://raw.githubusercontent.com/xxyypp/IBM_Dementia/master/Documentation/app_screenshot_main.jpg">
+</p>
+
+* User-defined To-do list for the user
+<p align="center">
+  <img width="250" height="442" src="https://raw.githubusercontent.com/xxyypp/IBM_Dementia/master/Documentation/app_screenshot_todo.jpg">
+</p>
+<p align="center">
+  <img width="250" height="442" src="https://raw.githubusercontent.com/xxyypp/IBM_Dementia/master/Documentation/app_screenshot_todo_1.jpg">
+</p>
+
+* Google map showing the current location
+<p align="center">
+  <img width="250" height="442" src="https://raw.githubusercontent.com/xxyypp/IBM_Dementia/master/Documentation/app_screenshot_main.jpg">
+</p>
+
+* User-defined destination can be used when click the list under the map 
+<p align="center">
+  <img width="250" height="442" src="https://raw.githubusercontent.com/xxyypp/IBM_Dementia/master/Documentation/app_screenshot_list.jpg">
+</p>
+
+* Emergency contact shortcuts that can send **HELP** message to each of the contact shortcuts
+<p align="center">
+  <img width="250" height="442" src="https://raw.githubusercontent.com/xxyypp/IBM_Dementia/master/Documentation/app_screenshot_main.jpg">
+</p>
+
+* Full customize user-setting including navigation options contacts settings and shortcut photo customization
+<p align="center">
+  <img width="250" height="442" src="https://raw.githubusercontent.com/xxyypp/IBM_Dementia/master/Documentation/app_screenshot_setting.jpg">
+</p>
+
+* Wristband connection status and warning
+<p align="center">
+  <img width="250" height="442" src="https://raw.githubusercontent.com/xxyypp/IBM_Dementia/master/Documentation/app_screenshot_setting_no_contact.jpg">
+</p>
+
+* Low battery warning message, send the current location to all shortcuts if the battery level is crucial.
+<p align="center">
+  <img width="250" height="442" src="https://raw.githubusercontent.com/xxyypp/IBM_Dementia/master/Documentation/app_screenshot.jpg">
+</p>
