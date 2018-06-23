@@ -73,7 +73,7 @@ Every 20 seconds, the Raspberry Pi runs a Python script that reads the data read
  
 ### 6. Phone connection status
 
-Every 10 seconds, the Raspberry Pi runs the iwtgetid command in the terminal through Node-RED to check if it is connected to the phone. The connection status is then passed onto the UI to appear as “Phone connected” or “Phone disconnected”.
+Every 10 seconds, the Raspberry Pi runs the `iwtgetid` command in the terminal through Node-RED to check if it is connected to the phone. The connection status is then passed onto the UI to appear as “Phone connected” or “Phone disconnected”.
  
 ### 7. Data logging
 
