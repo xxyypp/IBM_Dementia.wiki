@@ -42,6 +42,8 @@ The Watson Assistant Node also needs to be connected to a Workspace that contain
 
 Once, all the setup is done, Paige can be used by opening **127.0.0.1:1880/speaking** in the background and **127.0.0.1:1880/ui** for the user interface.
 
+###
+
 # Final_BOT funcitonalities
 
 ### 1. Voice Input
@@ -113,3 +115,34 @@ Currently the “heartbeats.txt” file is overwritten every time we measure a n
 <p align="left">
   <img width="400" height="200" src="https://github.com/xxyypp/IBM_Dementia/blob/master/Documentation/file_node_set.png">
 </p>
+
+# Extra Raspberry Pi settings
+
+To upgrade the prototype a few extra settings can be configured on the Raspberry Pi to make it look more like a finished product.
+
+### Turn on Node-RED on boot
+
+The instruction on how to do this are found on the following link:
+https://nodered.org/docs/hardware/raspberrypi
+Doing this means that after turning the Raspberry Pi on, you only have to open the two browser tabs to make the Prototype work.
+
+### Open browser tabs on boot
+
+By opening the browser tabs in full screen on boot, we can directly start using the device when the Raspberry Pi is turned on, without any set up. To do this follow these steps:
+
+1. Enter `sudo nano /home/pi/.config/lxsession/LXDE-pi/autostart on the terminal` window
+2. Add the following lines to the opened file
+
+`@xset s off`
+
+`@xset -dpms`
+
+`@xset s noblank`
+
+`@chromium-browser --kiosk http://127.0.0.1:1880/speaking`
+
+`@chromium-browser --kiosk http://127.0.0.1:1880/ui`
+
+### Note
+
+The webpages might ask for a reload when the they open or say that the address can’t be reached, to avoid this add `@sleep 30` (30 = seconds, can be changed if not enough) before the `@chromium` lines to leave enough time for Node-RED to start running and the Raspberry Pi to connect to the internet
