@@ -28,14 +28,14 @@ The user interface was designed to be as simple and intuitive as possible, with 
 A concern was that the user might forget to charge their phone before going out in public, and the phone might die, cutting off GPS data and communication abilities from the wristband. To combat this, a battery monitoring feature was added to the app. If the phone battery is somewhat low, a notification is sent, along with an optional vibrate alert) to warn the user to charge their phone before heading out. If the phone reaches a **critical battery level**, an automatic help signal is sent to the carers of the user, alerting them that the user is in a dangerous situation and may need to be collected. The usual current location and next safe place location are sent to the carers (see **Help** function).
 
 <p align="center">
-  <img width="250" height="442" src="https://raw.githubusercontent.com/xxyypp/IBM_Dementia/master/Documentation/app_screenshot_main.jpg">
+  <img width="250" height="442" src="https://raw.githubusercontent.com/xxyypp/IBM_Dementia/master/Documentation/doc_res/app_screenshot_main.jpg">
 </p>
 
 Since he app is the companion software for the wristband, the app needs to communicate with the wristband. We are using MQTT as the protocol for transmitting the information between the two devices. MQTT is a lightweight IoT communication protocol that was developed by IBM. (Link for MQTT website). One alternative option for the protocol is Bluetooth Low Energy. Both of these have their respective pros and cons. Since NodeRed includes an API for MQTT functionality, it was decided to use MQTT in the build. 
 
 The flowchart of our app is:
 <p align="center">
-  <img src="https://raw.githubusercontent.com/xxyypp/IBM_Dementia/master/Documentation/App_flowchart.png">
+  <img src="https://raw.githubusercontent.com/xxyypp/IBM_Dementia/master/Documentation/doc_res/App_flowchart.png">
 </p>
 
 ***
@@ -44,45 +44,45 @@ The flowchart of our app is:
 
 * Help button in the app main page, operating the same function as the wristband.
 <p align="center">
-  <img width="250" height="442" src="https://raw.githubusercontent.com/xxyypp/IBM_Dementia/master/Documentation/app_screenshot_main.jpg">
+  <img width="250" height="442" src="https://raw.githubusercontent.com/xxyypp/IBM_Dementia/master/Documentation/doc_res/app_screenshot_main.jpg">
 </p>
 
 * User-defined To-do list for the user
 <p align="center">
-  <img width="250" height="442" src="https://raw.githubusercontent.com/xxyypp/IBM_Dementia/master/Documentation/app_screenshot_todo.jpg">
+  <img width="250" height="442" src="https://raw.githubusercontent.com/xxyypp/IBM_Dementia/master/Documentation/doc_res/app_screenshot_todo.jpg">
 </p>
 <p align="center">
-  <img width="250" height="442" src="https://raw.githubusercontent.com/xxyypp/IBM_Dementia/master/Documentation/app_screenshot_todo_1.jpg">
+  <img width="250" height="442" src="https://raw.githubusercontent.com/xxyypp/IBM_Dementia/master/Documentation/doc_res/app_screenshot_todo_1.jpg">
 </p>
 
 * Google map showing the current location
 <p align="center">
-  <img width="250" height="442" src="https://raw.githubusercontent.com/xxyypp/IBM_Dementia/master/Documentation/app_screenshot_main.jpg">
+  <img width="250" height="442" src="https://raw.githubusercontent.com/xxyypp/IBM_Dementia/master/Documentation/doc_res/app_screenshot_main.jpg">
 </p>
 
 * User-defined destination can be used when click the list under the map 
 <p align="center">
-  <img width="250" height="442" src="https://raw.githubusercontent.com/xxyypp/IBM_Dementia/master/Documentation/app_screenshot_list.jpg">
+  <img width="250" height="442" src="https://raw.githubusercontent.com/xxyypp/IBM_Dementia/master/Documentation/doc_res/app_screenshot_list.jpg">
 </p>
 
 * Emergency contact shortcuts that can send **HELP** message to each of the contact shortcuts
 <p align="center">
-  <img width="250" height="442" src="https://raw.githubusercontent.com/xxyypp/IBM_Dementia/master/Documentation/app_screenshot_main.jpg">
+  <img width="250" height="442" src="https://raw.githubusercontent.com/xxyypp/IBM_Dementia/master/Documentation/doc_res/app_screenshot_main.jpg">
 </p>
 
 * Full customize user-setting including navigation options contacts settings and shortcut photo customization
 <p align="center">
-  <img width="250" height="442" src="https://raw.githubusercontent.com/xxyypp/IBM_Dementia/master/Documentation/app_screenshot_setting.jpg">
+  <img width="250" height="442" src="https://raw.githubusercontent.com/xxyypp/IBM_Dementia/master/Documentation/doc_res/app_screenshot_setting.jpg">
 </p>
 
 * Wristband connection status and warning
 <p align="center">
-  <img width="250" height="442" src="https://raw.githubusercontent.com/xxyypp/IBM_Dementia/master/Documentation/app_screenshot_setting_no_contact.jpg">
+  <img width="250" height="442" src="https://raw.githubusercontent.com/xxyypp/IBM_Dementia/master/Documentation/doc_res/app_screenshot_setting_no_contact.jpg">
 </p>
 
 * Low battery warning message, send the current location to all shortcuts if the battery level is crucial.
 <p align="center">
-  <img src="https://raw.githubusercontent.com/xxyypp/IBM_Dementia/master/Documentation/app_screenshot_battery_warning.jpg">
+  <img src="https://raw.githubusercontent.com/xxyypp/IBM_Dementia/master/Documentation/doc_res/app_screenshot_battery_warning.jpg">
 </p>
 
 ***
