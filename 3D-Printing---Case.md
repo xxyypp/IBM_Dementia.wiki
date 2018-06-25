@@ -10,14 +10,14 @@ The 3d design is divided into two parts. The first part is to design the box to 
 
 ## Design process
 The bottom of case:
-![](https://github.com/xxyypp/IBM_Dementia/blob/master/Documentation/1.PNG)
+![](https://github.com/xxyypp/IBM_Dementia/blob/master/Documentation/doc_res/1.PNG)
 The right open part of case:
-![](https://github.com/xxyypp/IBM_Dementia/blob/master/Documentation/2.PNG)
+![](https://github.com/xxyypp/IBM_Dementia/blob/master/Documentation/doc_res/2.PNG)
 The overview of case:
-![](https://github.com/xxyypp/IBM_Dementia/blob/master/Documentation/3.PNG)
+![](https://github.com/xxyypp/IBM_Dementia/blob/master/Documentation/doc_res/3.PNG)
 The overview of screen case:
-![](https://github.com/xxyypp/IBM_Dementia/blob/master/Documentation/4.PNG)
+![](https://github.com/xxyypp/IBM_Dementia/blob/master/Documentation/doc_res/4.PNG)
 
 ***
 
-Here is the 3D printing project file:
+[Project Source File can be found here:](https://github.com/xxyypp/IBM_Dementia/tree/master/Documentation/3D%20Printing%20Project%20File)
