@@ -1,12 +1,38 @@
-Welcome to the IBM_Dementia wiki!
+# About 
 
-Follow the table of contents below, you will be able to go through all of our projects, including the _Android App_, _Node-RED design_, _assemble the sensors_ and the _3D printing_ process.
+Welcome to the Documentation page of the **IBM Dementia Protector** Project!
 
-We also keep the _team meeting notes_ including decision making in each of the meeting, if you have interest, feel free.
+This wiki contains a detailed explanation of every aspect of the Project. To develop your own Dementia Protector, follow the steps presented in **each one** of the following Pages.
+
+The _team meeting notes_ presents all the decisions made in each of the meetings in a chronological order. Feel free to consult them if you are interested.
 
 ***
 
-## Table of Contents
+# Requirements
+
+These are the all the components needed to assemble the device:
+
+* Raspberry Pi 3 B+ (tested with Raspbian only)
+* Adafruit PiTFT Plus 2.8" touchscreen (either Capacitive or Resistive)
+* USB Microphone
+* 40 Pin ribbon connector
+* Solder Board (with screws and nuts to fix it to the Raspberry Pi)
+* AdAfruit BME280 Temperature and Humidity sensor
+* Adafruit ADS1015 Analog-to-Digital Converter
+* Pulse sensor
+* Cables for the sensor board
+* Velcro straps to fix the cover to the rest of the case
+
+The following tools where also used:
+
+* IBM Cloud and Node-RED
+* Android Studio
+* Any 3D design tool for the case
+* 3D printer
+* Soldering station
+***
+
+# Table of Contents
 * [Android App](https://github.com/xxyypp/IBM_Dementia/wiki/Android-App)
 * [Node RED](https://github.com/xxyypp/IBM_Dementia/wiki/Node-RED)
 * [Sensors](https://github.com/xxyypp/IBM_Dementia/wiki/Sensors)
