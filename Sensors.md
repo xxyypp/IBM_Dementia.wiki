@@ -13,7 +13,7 @@ To save space on the soldering board, only one column of the GPIO connector was 
 ## Assembling the board:
 The board has four major components, the row connection to the GPIO pins (Pin 1-39, only odds), the ADS1115 Analog to Digital converter (ADC), the pulse sensor connections and the BME280 temperature and Humidity sensor.
 
-![Sensor image 1](https://raw.githubusercontent.com/xxyypp/IBM_Dementia/master/Documentation/Sensor1.png)
+![Sensor image 1](https://raw.githubusercontent.com/xxyypp/IBM_Dementia/master/Documentation/doc_res/Sensor1.png)
 
 As illustrated in the schematic, the ADC directly connects to the GPIO row with the following connections:
 * VDD to Pin 1
@@ -21,7 +21,7 @@ As illustrated in the schematic, the ADC directly connects to the GPIO row with 
 * SCL to Pin 5
 * SDA to Pin 3
 
-![Sensor image 2](https://raw.githubusercontent.com/xxyypp/IBM_Dementia/master/Documentation/Sensor2.png)
+![Sensor image 2](https://raw.githubusercontent.com/xxyypp/IBM_Dementia/master/Documentation/doc_res/Sensor2.png)
 
 The pulse sensor connects to both the GPIO row and the ADC:
 * Vcc to Pin 17
@@ -34,11 +34,11 @@ The BME280 communicates to the GPIO pins through the ADC:
 * SCK to SCL of the ADC
 * SDI to SDA of the ADC
 
-![Sensor image 3](https://raw.githubusercontent.com/xxyypp/IBM_Dementia/master/Documentation/Sensor3.png)
+![Sensor image 3](https://raw.githubusercontent.com/xxyypp/IBM_Dementia/master/Documentation/doc_res/Sensor3.png)
 
 Once everything is connected properly, both sides can be fixed to the bottom of the Raspberry Pi, with the BME280 reversed as such:
 
-![Sensor image 4](https://raw.githubusercontent.com/xxyypp/IBM_Dementia/master/Documentation/Sensor4.png)
+![Sensor image 4](https://raw.githubusercontent.com/xxyypp/IBM_Dementia/master/Documentation/doc_res/Sensor4.png)
 
 ## Using both the display and the GPIO Pins:
 The sensor board doesn’t directly connect to the Raspberry Pi’s GPIO Pins since these are all used to connect the PiTFT screen. The ribbon cable that goes to the sensor board comes from the bottom of the PiTFT on a relayed GPIO connection.
