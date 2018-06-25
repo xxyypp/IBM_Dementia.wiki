@@ -1,3 +1,12 @@
+# Table of Contents
+* [Android App](https://github.com/xxyypp/IBM_Dementia/wiki/Android-App)
+* [Node RED](https://github.com/xxyypp/IBM_Dementia/wiki/Node-RED)
+* [Sensors](https://github.com/xxyypp/IBM_Dementia/wiki/Sensors)
+* [3D Printing](https://github.com/xxyypp/IBM_Dementia/wiki/3D-Printing---Case)
+* [Team Meeting Notes](https://github.com/xxyypp/IBM_Dementia/blob/master/Documentation/Formal%20Team%20Meeting.pdf)
+
+***
+
 # About 
 
 Welcome to the Documentation page of the **IBM Dementia Protector** Project!
@@ -10,7 +19,7 @@ The _team meeting notes_ presents all the decisions made in each of the meetings
 
 # Requirements
 
-These are the all the components needed to assemble the device:
+These are the all the **components** needed to assemble the device:
 
 * Raspberry Pi 3 B+ (tested with Raspbian only)
 * Adafruit PiTFT Plus 2.8" touchscreen (either Capacitive or Resistive)
@@ -23,18 +32,10 @@ These are the all the components needed to assemble the device:
 * Cables for the sensor board
 * Velcro straps to fix the cover to the rest of the case
 
-The following tools where also used:
+The following **tools** where also used:
 
 * IBM Cloud and Node-RED
 * Android Studio
 * Any 3D design tool for the case
 * 3D printer
 * Soldering station
-***
-
-# Table of Contents
-* [Android App](https://github.com/xxyypp/IBM_Dementia/wiki/Android-App)
-* [Node RED](https://github.com/xxyypp/IBM_Dementia/wiki/Node-RED)
-* [Sensors](https://github.com/xxyypp/IBM_Dementia/wiki/Sensors)
-* [3D Printing](https://github.com/xxyypp/IBM_Dementia/wiki/3D-Printing---Case)
-* [Team Meeting Notes](https://github.com/xxyypp/IBM_Dementia/blob/master/Documentation/Formal%20Team%20Meeting.pdf)
