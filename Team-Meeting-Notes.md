@@ -1,1 +1,1 @@
-[Team Meeting Notes](Documentation/Formal Team Meeting.pdf "Team Meeting Notes")
+[Team Meeting Notes](https://github.com/xxyypp/IBM_Dementia/blob/master/Documentation/Formal%20Team%20Meeting.pdf "Team Meeting Notes")
