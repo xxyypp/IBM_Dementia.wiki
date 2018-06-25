@@ -20,4 +20,4 @@ The overview of screen case:
 
 ***
 
-[Project Source File can be found here:](https://github.com/xxyypp/IBM_Dementia/tree/master/Documentation/3D%20Printing%20Project%20File)
+[Project Source File can be found here](https://github.com/xxyypp/IBM_Dementia/tree/master/Documentation/3D%20Printing%20Project%20File)
