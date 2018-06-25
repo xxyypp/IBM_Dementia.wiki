@@ -110,10 +110,10 @@ The API used for the speech recognition has a built-in timeout interval that tur
 Currently the “heartbeats.txt” file is overwritten every time we measure a new sensor value, this can easily be changed by changing the /home/pi/Desktop/heartbeats node’s “action” setting to “append to file” but this will cause the text file to get a new line every 20 seconds causing 4320 lines/day making it very unclear.
 
 <p align="left">
-  <img width="400" height="200" src="https://github.com/xxyypp/IBM_Dementia/blob/master/Documentation/heartbeats_node.png">
+  <img width="400" height="200" src="https://github.com/xxyypp/IBM_Dementia/blob/master/Documentation/doc_res/heartbeats_node.png">
 </p>
 <p align="left">
-  <img width="400" height="200" src="https://github.com/xxyypp/IBM_Dementia/blob/master/Documentation/file_node_set.png">
+  <img width="400" height="200" src="https://github.com/xxyypp/IBM_Dementia/blob/master/Documentation/doc_res/file_node_set.png">
 </p>
 
 # Extra Raspberry Pi settings
