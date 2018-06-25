@@ -108,3 +108,13 @@ The flowchart of our app is:
 Have the navigation inside the app itself, without opening the external app. 
 
 - [ ] Bluetooth earphone/ speaker connection can be designed and applied. So that the user can hear and use the Paige AI easier, more convenient and more accurate.
+
+***
+
+### Reference
+Google Map SDK - https://developers.google.com/maps/documentation/android-sdk/intro <br/>
+Google Place SKD - https://developers.google.com/places/android-sdk/intro <br/>
+Android Developer - https://developer.android.com/studio/ <br/>
+MQTT - https://www.eclipse.org/paho/clients/java/ <br/>
+&ensp;&ensp;&ensp;&ensp;&ensp;    - https://wildanmsyah.wordpress.com/2017/05/11/mqtt-android-client-tutorial/ <br/>
+ToDo List - https://www.sitepoint.com/starting-android-development-creating-todo-app/     <br/>
