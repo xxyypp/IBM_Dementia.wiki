@@ -46,6 +46,10 @@ Once, all the setup is done, Paige can be used by opening **127.0.0.1:1880/speak
 
 # Final_BOT functionalities
 
+<p align="center">
+  <img width="800" height="350" src="https://github.com/xxyypp/IBM_Dementia/blob/master/Documentation/flows.png">
+</p>
+
 ### 1. Voice Input
 
 An HTML voice recording constantly runs in the background on **127.0.0.1:1880/speaking** to record any audio coming into the microphone connected to the Raspberry Pi. This webpage cooperates with a JavaScript that handles audio processing. The speaking page **shuts off the microphone for 8 seconds after it sends and audio message** to the rest of the flows to ensure that Paige doesn’t hear herself talk and refreshes automatically every 30 seconds to ensure that the microphone doesn’t stop recording because of a timeout.
@@ -86,6 +90,10 @@ After the user requires help (through the HELP button, voice input or App), the 
 ### 9. MQTT Communication
 
 All the communication from phone to Raspberry Pi is done through **MQTT**. An MQTT Broker runs on the Raspberry Pi and since the phone is on the same network, all the data published by the phone can be read by the Raspberry Pi, vice versa.
+
+### 10. To do list
+
+The To do list that appears on the phone can also be displayed on Paige's screen by swiping on the screen once the UI is opened.
 
 ***
 
