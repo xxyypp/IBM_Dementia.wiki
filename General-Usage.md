@@ -32,6 +32,10 @@ If you require direct assistance and don't want to go through the whole conversa
 
 ### 6. Checking on the patient from outside
 
+Right now the patient health data is logged in the cloud, which can be accessed in 2 ways:
+1) Via the Node-Red dashboard which displays the data as time series (beats-per-minute, skin temperature, and skin humidity). This is possible because the Node-Red dashboard is hosted externally via Dataplicity. The user however can change the hosting method.
+2) Via Dropbox where the above data is stored as a csv file. The csv file can be easily read using excel or other programs which allows for further analysis using statistical or machine learning methods. 
+
 ### 7. Playing audio
 
 To hear what the assistant says, either connect an audio device to the Raspberry's jack connection or open the UI by logging onto the IP address of the Raspberry Pi on another device (that has built in audio) that is connected to the same network (also the phone).
