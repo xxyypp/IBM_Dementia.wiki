@@ -135,7 +135,7 @@ Currently the “heartbeats.txt” file is **overwritten** every time we measure
   <img width="400" height="200" src="https://github.com/xxyypp/IBM_Dementia/blob/master/Documentation/doc_res/file_node_set.png">
 </p>
 
-# Extra Raspberry Pi settings
+# Raspberry Pi settings
 
 To upgrade the prototype a few extra settings can be configured on the Raspberry Pi to make it look more like a finished product.
 
