@@ -19,7 +19,7 @@ Instructions to edit the App for a new phone are available on the **Android App*
 
 ### 3. Putting the device on
 
-Place the pulse sensor under the the index finger and the wrist of the device on the wrist, like a watch
+Place the pulse sensor under the the index finger and the rest of the device on the wrist, like a watch.
 
 ### 4. Talking to Paige
 
