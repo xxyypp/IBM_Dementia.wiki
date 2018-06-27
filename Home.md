@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="700" height="500" src="https://github.com/xxyypp/IBM_Dementia/blob/master/Documentation/paige_ed.jpg">
+  <img width="500" height="350" src="https://github.com/xxyypp/IBM_Dementia/blob/master/Documentation/paige_ed.jpg">
 </p>
 
 # Table of Contents
