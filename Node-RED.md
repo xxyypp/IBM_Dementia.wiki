@@ -35,7 +35,7 @@ Once these have been added to the **palette**, the flows designed to operate the
 
 ## Additional Setup
 For the information to be shared among the Node-Red, the app, and the cloud, an **MQTT broker** must be set up on the Raspberry Pi (here is how to do it: https://www.youtube.com/watch?v=AsDHEDbyLfg)
-The IBM Watson nodes and Google Nodes need **credentials** to function properly. The **Watson credentials** can be obtained through **IBM Cloud** (on Bluemix) by creating a **Text-to-Speech and Watson Assistant** service. Similarly, the Google API key for the “Google Directions” functionality can be found on https://www.console.developer.google.com.
+The IBM Watson nodes, **Dropbox Node** and Google Nodes need **credentials** to function properly. The **Watson credentials** can be obtained through **IBM Cloud** (on Bluemix) by creating a **Text-to-Speech and Watson Assistant** service. Similarly, the Google API key for the “Google Directions” functionality can be found on https://www.console.developer.google.com. Lastly, the **Dropbox node's credentials** can be obtained by creating a **Dropbox API account** for which the steps are explained, when you click on the node, in the editor.
 The Watson Assistant Node also needs to be connected to a Workspace that contains all the dialogs and intents. A “Paige” Workspace was created for this purpose. It has the following ID:
  
 **Paige workspace ID: 2c9e65e8-c4c6-44b2-bc19-902b906eed2b**  
