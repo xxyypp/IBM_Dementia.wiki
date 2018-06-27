@@ -95,6 +95,9 @@ All the communication from phone to Raspberry Pi is done through **MQTT**. An MQ
 
 The To do list that appears on the phone can also be displayed on Paige's screen by swiping on the screen once the UI is opened.
 
+### 11. Periodic check
+
+Periodically, the Device will ask whether the user is doing alright and expect a response from the user before allowing him to do anything else.
 ***
 
 # Current Limitations
@@ -112,7 +115,15 @@ The user can easily get confused if they don’t follow the flow of the conversa
 ### * Microphone problems
 
 The API used for the speech recognition has a built-in **timeout interval** that turns off the mic if no voice is detected for a certain period of time. While running it on the Raspberry Pi, this timeout is not constant meaning that it is hard to predict when the mic will turn off. Currently, this is worked around by having the speaking page **refresh every 30 seconds** (which turn the mic back on). However, this means that if the timeout delay is shorter than 30 seconds, the **mic will still turn** off and if the refresh occurs during the 8 seconds where the mic is supposed to be turned off, the **Assistant might hear itself speak**. Also, the “Phone connected” message on the UI only corresponds to the 8 seconds turn off after speech is transmitted to the Assistant, it **doesn’t react to** the mic turning off because of **errors**.
+
+### * Periodic Checking
  
+The check functionality is currently disabled since it clashes with the rest of the possible dialogues. That is, if the check occurs while the user is talking with the Assistant, it will run into an error and will have to be reset. To enable the check functionality, simply change the *repeat action* of the *check action* to the desired interval.
+
+<p align="left">
+  <img width="400" height="200" src="https://github.com/xxyypp/IBM_Dementia/blob/master/Documentation/doc_res/check_node.png">
+</p>
+
 ### * Data Logging
 
 Currently the “heartbeats.txt” file is **overwritten** every time we measure a new sensor value, this can easily be changed by changing the /home/pi/Desktop/heartbeats node’s “action” setting to “**append to file**” but this will cause the text file to get a new line every 20 seconds causing 4320 lines/day making it very unclear.
