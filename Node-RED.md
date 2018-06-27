@@ -121,7 +121,7 @@ The API used for the speech recognition has a built-in **timeout interval** that
 The check functionality is currently disabled since it clashes with the rest of the possible dialogues. That is, if the check occurs while the user is talking with the Assistant, it will run into an error and will have to be reset. To enable the check functionality, simply change the *repeat action* of the *check action* to the desired interval.
 
 <p align="left">
-  <img width="400" height="200" src="https://github.com/xxyypp/IBM_Dementia/blob/master/Documentation/doc_res/check_node.png">
+  <img width="400" height="200" src="https://github.com/xxyypp/IBM_Dementia/blob/master/Documentation/check_node.png">
 </p>
 
 ### * Data Logging
