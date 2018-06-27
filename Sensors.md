@@ -17,7 +17,7 @@ The BME280 sensor is connected in a very similar way as the Pulse Sensor Amped. 
 
 The two scripts were combined into a custom script that you will have to Download onto the Raspberry Pi's Desktop:
 
-[allsensors.py](https://raw.githubusercontent.com/xxyypp/IBM_Dementia/master/NodeRed/allsensors.py)
+[allsensors.py](https://github.com/xxyypp/IBM_Dementia/master/NodeRed/allsensors.py)
 
 ## Assembling the board:
 The board has four major components, the row connection to the GPIO pins (Pin 1-39, only odds), the ADS1115 Analog to Digital converter (ADC), the pulse sensor connections and the BME280 temperature and Humidity sensor.
