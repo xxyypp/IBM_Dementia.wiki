@@ -20,4 +20,8 @@ The overview of screen case:
 
 ***
 
+## Construction
+
+When the case is printed, the box part will have to be trimmed to the exact size of your device. Also, the cover can be fixed to the box with velcro straps in  order to make it easy enough to take the device out of its case. And lastly, we recommend punching a whole at the "hand side" of the box to allow the pulse sensor's cables to come out smoothly.
+
 [Project Source File can be found here](https://github.com/xxyypp/IBM_Dementia/tree/master/Documentation/3D%20Printing%20Project%20File)
