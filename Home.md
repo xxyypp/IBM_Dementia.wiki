@@ -8,7 +8,7 @@
 * [Sensors](https://github.com/xxyypp/IBM_Dementia/wiki/Sensors)
 * [3D Printing](https://github.com/xxyypp/IBM_Dementia/wiki/3D-Printing---Case)
 * [Team Meeting Notes](https://github.com/xxyypp/IBM_Dementia/blob/master/Documentation/Formal%20Team%20Meeting.pdf)
-* [General Usage](https://github.com/xxyypp/IBM_Dementia/wiki/General)
+* [General Usage](https://github.com/xxyypp/IBM_Dementia/wiki/General-Usage)
 
 ***
 
