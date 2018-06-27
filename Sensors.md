@@ -10,6 +10,11 @@ For optimal operating conditions, the BME280 needs to face the skin, yet the boa
 
 To save space on the soldering board, only one column of the GPIO connector was soldered onto the the board since all the pins used by the Prototype lie on the odd numbered pin side. 
 
+## Setting-Up the Pulse Sensor
+Before placing the sensors onto the board, it is necessary to make sure that they function in the desired way and log the data in the required format. Firstly, the Pulse sensor Amped works through I2C, so it is necessary to configure I2C setting on the Raspberry Pi as shown under the following link https://learn.adafruit.com/adafruits-raspberry-pi-lesson-4-gpio-setup/configuring-i2c. After the I2C communication is configured on the Raspberry Pi, it is a matter of running an open-source Python script available under https://github.com/udayankumar/heart-rate-raspberry-pi/blob/master/heartBeats.py. This will enable the sensor to communicate with the Raspberry Pi and read heart rate in beats per minute.
+
+The BME280 sensor is connected in a very similar way as the Pulse Sensor Amped. Once again, an I2C connection must be set-up with the Raspberry Pi, just like with the pulse sensor and then both sensors can be connected in parallel for simultaneous I2C communication. The code needed to read temperature and humidity is used from a code sample for the BME680 sensor under https://github.com/pimoroni/bme680/tree/master/examples with alterations to fit the specific function for the BME280. Namely, the initialisation parameters have to be adjusted to fit the BME280. After these set-up instructions, both chips can be connected and used in parallel I2C communication to the Raspberry Pi.
+
 ## Assembling the board:
 The board has four major components, the row connection to the GPIO pins (Pin 1-39, only odds), the ADS1115 Analog to Digital converter (ADC), the pulse sensor connections and the BME280 temperature and Humidity sensor.
 
