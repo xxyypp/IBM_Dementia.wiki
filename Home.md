@@ -1,3 +1,7 @@
+<p align="center">
+  <img width="700" height="500" src="https://github.com/xxyypp/IBM_Dementia/blob/master/Documentation/paige_ed.jpg">
+</p>
+
 # Table of Contents
 * [Android App](https://github.com/xxyypp/IBM_Dementia/wiki/Android-App)
 * [Node RED](https://github.com/xxyypp/IBM_Dementia/wiki/Node-RED)
