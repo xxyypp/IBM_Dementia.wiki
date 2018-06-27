@@ -15,6 +15,7 @@ You might have to refresh the pages if they don't open properly.
 ### 2. Connection
 
 The first time the device is turned on, the Raspberry Pi needs to be connected to the phone. A simple button on the top-right of the Desktop is available for that purpose.
+Instructions to edit the App for a new phone are available on the **Android App** page of the wiki.
 
 ### 3. Putting the device on
 
