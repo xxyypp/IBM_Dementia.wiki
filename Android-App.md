@@ -111,6 +111,19 @@ Have the navigation inside the app itself, without opening the external app.
 
 ***
 
+### Important
+For the initial setup of the phone, please make sure to mark the IP address of your Raspberry Pi and change it corresponding with the IP address in the file:
+`IBM_Dementia/MyApp/app/src/main/java/helpers/MqttHelper.java`
+and
+Node RED flow MQTT component.
+
+e.g.<br/>
+`final String serverUri = "tcp://xxx.xxx.xxx.xxx:1883";`
+
+Replace xxx with the IP address(192.168.43.185) of the Raspberry Pi and hence `serverUri = "tcp://192.168.43.185:1883";`
+
+***
+
 ### Reference
 Google Map SDK - https://developers.google.com/maps/documentation/android-sdk/intro <br/>
 Google Place SKD - https://developers.google.com/places/android-sdk/intro <br/>
