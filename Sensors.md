@@ -15,6 +15,10 @@ Before placing the sensors onto the board, it is necessary to make sure that the
 
 The BME280 sensor is connected in a very similar way as the Pulse Sensor Amped. Once again, an I2C connection must be set-up with the Raspberry Pi, just like with the pulse sensor and then both sensors can be connected in parallel for simultaneous I2C communication. The code needed to read temperature and humidity is used from a code sample for the BME680 sensor under https://github.com/pimoroni/bme680/tree/master/examples with alterations to fit the specific function for the BME280. Namely, the initialisation parameters have to be adjusted to fit the BME280. After these set-up instructions, both chips can be connected and used in parallel I2C communication to the Raspberry Pi.
 
+The two scripts were combined into a custom script that you will have to Download onto the Raspberry Pi's Desktop:
+
+[allsensors.py](https://raw.githubusercontent.com/xxyypp/IBM_Dementia/master/NodeRed/allsensors.py)
+
 ## Assembling the board:
 The board has four major components, the row connection to the GPIO pins (Pin 1-39, only odds), the ADS1115 Analog to Digital converter (ADC), the pulse sensor connections and the BME280 temperature and Humidity sensor.
 
