@@ -43,6 +43,6 @@ To hear what the assistant says, either connect an audio device to the Raspberry
 ### 8. Exiting the UI after launch
 
 The UI automatically opens on a full screen chromium tab. To exit this page you will have to close chromium (Alt+F4).
-You can also switch to the `speaking` page by pressing F5 and refresh it with F4.
+You can also switch to the `speaking` page by pressing CTRL+SHFT+TAB and refresh it with F4.
 
 _NOTE_: In order to do all the setup you will need to connect a keyboard (or mouse) to the USB entrance of the Device.  
